@@ -1,0 +1,446 @@
+[
+  {
+    "id": "olival-01",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "As azeitonas verdes e as azeitonas pretas nascem sempre de variedades diferentes de oliveira.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "A cor depende sobretudo da maturação: a mesma azeitona começa verde, fica arroxeada e acaba escura. Algumas variedades são mais usadas em verde, como a Maçanilha, mas também elas escurecem se ficarem na árvore.",
+    "cena": "olival"
+  },
+  {
+    "id": "olival-02",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Segundo o ditado popular, o que é que, tal como o azeite, vem sempre ao de cima?",
+    "opcoes": [
+      "A mentira",
+      "A verdade",
+      "A inveja",
+      "A fortuna"
+    ],
+    "certa": 1,
+    "explicacao": "O azeite é menos denso do que a água e por isso flutua, tal como a verdade acaba por aparecer. Foi também durante séculos o combustível das candeias. A palavra portuguesa vem do árabe «az-zayt».",
+    "cena": "azeite"
+  },
+  {
+    "id": "olival-03",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Quantos quilos de azeitona são normalmente precisos para fazer um litro de azeite?",
+    "opcoes": [
+      "1 a 2 quilos",
+      "5 a 8 quilos",
+      "15 a 20 quilos",
+      "30 a 40 quilos"
+    ],
+    "certa": 1,
+    "explicacao": "Com rendimentos à volta de 12 a 18%, 100 quilos de azeitona dão uns 13 a 20 litros. O resto é sobretudo água, polpa e caroço.",
+    "depende": "Depende da variedade, da maturação, da rega e da chuva antes da colheita.",
+    "cena": "lagar"
+  },
+  {
+    "id": "olival-04",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Na apanha da azeitona, o que é varejar?",
+    "opcoes": [
+      "Bater nos ramos com varas para a azeitona cair",
+      "Separar as folhas da azeitona com uma ventoinha",
+      "Estender os panos no chão à volta da oliveira",
+      "Escolher à mão a azeitona melhor para a cura"
+    ],
+    "certa": 0,
+    "explicacao": "A azeitona cai sobre panos, em geral entre outubro e dezembro. O varejo com força parte os raminhos que iam produzir no ano seguinte. A ripagem, à mão ou com pentes, é mais suave, e os vibradores sacodem o tronco ou os ramos.",
+    "cena": "cestoOlival"
+  },
+  {
+    "id": "olival-05",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Que país é, em geral, o maior produtor de azeite do mundo?",
+    "opcoes": [
+      "Itália",
+      "Grécia",
+      "Espanha",
+      "Portugal"
+    ],
+    "certa": 2,
+    "explicacao": "Espanha produz normalmente mais do que qualquer outro país, com grande peso da Andaluzia e da variedade Picual. Portugal costuma ficar entre os dez maiores. Cada português consome cerca de 7 quilos de azeite por ano.",
+    "cena": "provaAzeite"
+  },
+  {
+    "id": "olival-06",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Se o azeite fica turvo ou solidifica com o frio, é sinal de que foi misturado com outros óleos.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "O azeite puro também turva e endurece com o frio, por causa das suas gorduras e ceras naturais. À temperatura ambiente volta ao normal. O «teste do frigorífico» não serve para detetar fraudes.",
+    "cena": "azeite"
+  },
+  {
+    "id": "olival-07",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Quem faz a maior parte do trabalho de polinização da oliveira?",
+    "opcoes": [
+      "As abelhas",
+      "O vento",
+      "As borboletas",
+      "As formigas"
+    ],
+    "certa": 1,
+    "explicacao": "A flor da oliveira é pequena e produz muito pólen, que viaja pelo ar. É por isso que há tantas alergias em maio e junho. Chuva ou calor forte na floração podem estragar a colheita do ano.",
+    "cena": "lupaOlival"
+  },
+  {
+    "id": "olival-08",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Porque é que quase nunca se come a azeitona acabada de apanhar da árvore?",
+    "opcoes": [
+      "Porque é demasiado dura para trincar",
+      "Porque é muito amarga e precisa de cura",
+      "Porque é venenosa enquanto está crua",
+      "Porque ainda não tem gordura nenhuma"
+    ],
+    "certa": 1,
+    "explicacao": "O amargor vem da oleuropeína, um composto natural da azeitona. A cura retira-o com mudas de água, salmoura ou soda. Retalhar ou britar a azeitona acelera o processo.",
+    "depende": "Depende do método: a azeitona britada fica pronta em dias ou semanas, a inteira em salmoura demora meses.",
+    "cena": "cestoOlival"
+  },
+  {
+    "id": "olival-09",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Qual é o melhor sítio para guardar o azeite em casa?",
+    "opcoes": [
+      "Num armário fresco e escuro, bem fechado",
+      "Numa garrafa clara, à janela da cozinha",
+      "Ao lado do fogão, para não endurecer",
+      "Num jarro aberto, para poder respirar"
+    ],
+    "certa": 0,
+    "explicacao": "A luz, o calor e o ar são os grandes inimigos do azeite, porque o oxidam e o tornam rançoso. O azeite não melhora com a idade. O ideal é gastá-lo no espaço de um ano a ano e meio depois da colheita.",
+    "cena": "azeite"
+  },
+  {
+    "id": "olival-10",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Uma oliveira plantada hoje, vinda de viveiro, demora normalmente mais de 20 anos a dar as primeiras azeitonas.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "As plantas de viveiro, quase sempre obtidas por estaca, dão as primeiras azeitonas ao fim de uns 3 a 5 anos. A fama de lentidão vem das árvores nascidas de caroço e do olival antigo de sequeiro.",
+    "depende": "Depende da variedade, da rega e do sistema: em sebe a produção começa mais cedo do que no sequeiro.",
+    "cena": "plantar"
+  },
+  {
+    "id": "olival-11",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Que parte do azeite português é hoje produzida, em geral, no Alentejo?",
+    "opcoes": [
+      "Cerca de um quarto",
+      "Cerca de metade",
+      "Cerca de dois terços",
+      "Cerca de 80% ou mais"
+    ],
+    "certa": 3,
+    "explicacao": "A água do Alqueva mudou o mapa do azeite. Só na zona de influência do Alqueva há mais de 70 mil hectares de olival. Trás-os-Montes continua a ser a outra grande região olivícola.",
+    "cena": "sebe"
+  },
+  {
+    "id": "olival-12",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Quantas oliveiras por hectare tem normalmente um olival em sebe (superintensivo)?",
+    "opcoes": [
+      "50 a 150",
+      "300 a 600",
+      "1200 a 2500",
+      "6000 a 9000"
+    ],
+    "certa": 2,
+    "explicacao": "As árvores ficam a cerca de 1,5 metros na linha e a uns 4 metros entre linhas, para a máquina passar por cima. No olival tradicional, a uns 10 metros de distância, cabem cerca de 100 por hectare. O intensivo fica nas 300 a 600.",
+    "cena": "sebe"
+  },
+  {
+    "id": "olival-13",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Para o rótulo dizer «extração a frio», a temperatura no lagar tem de ficar abaixo de quantos graus?",
+    "opcoes": [
+      "10 °C",
+      "18 °C",
+      "27 °C",
+      "40 °C"
+    ],
+    "certa": 2,
+    "explicacao": "«A frio» não quer dizer gelado: o limite legal são os 27 °C. Aquecer mais a massa faz sair mais azeite, mas perdem-se aromas e antioxidantes.",
+    "cena": "lagar"
+  },
+  {
+    "id": "olival-14",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual é a acidez máxima permitida num azeite virgem extra?",
+    "opcoes": [
+      "0,1%",
+      "0,8%",
+      "2,0%",
+      "3,3%"
+    ],
+    "certa": 1,
+    "explicacao": "O azeite virgem pode ir até 2%, mas o virgem extra não passa de 0,8% e não pode ter defeitos na prova. Esta acidez não se sente na boca: mede-se em laboratório e revela azeitona danificada ou mal tratada.",
+    "cena": "provaAzeite"
+  },
+  {
+    "id": "olival-15",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "Na prova oficial de azeite, o amargo e o picante na garganta contam como atributos positivos.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "Frutado, amargo e picante são os três atributos positivos da prova. O picante vem de antioxidantes naturais, como o oleocantal, e é mais forte no azeite novo de azeitona verde. Ranço, mofo e tulha são defeitos.",
+    "cena": "provaAzeite"
+  },
+  {
+    "id": "olival-16",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Porque é que uma oliveira muito carregada num ano costuma dar pouco no ano seguinte?",
+    "opcoes": [
+      "Porque as raízes secam depois da colheita",
+      "Porque a carga trava os gomos de flor seguintes",
+      "Porque o pólen se gasta todo no primeiro ano",
+      "Porque as folhas caem todas durante o inverno"
+    ],
+    "certa": 1,
+    "explicacao": "É a safra e contrassafra. A azeitona e o seu caroço inibem a formação de flor para o ano seguinte e deixam a árvore com menos reservas e ramos novos. Poda equilibrada, rega e colheita cedo suavizam o sobe e desce.",
+    "cena": "olival"
+  },
+  {
+    "id": "olival-17",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual é, em geral, a melhor altura para fazer a poda principal da oliveira?",
+    "opcoes": [
+      "Em plena floração, com a flor aberta",
+      "No pico do verão, com tempo seco",
+      "No fim do inverno, passadas as geadas",
+      "No início do outono, antes da apanha"
+    ],
+    "certa": 2,
+    "explicacao": "Poda-se depois da colheita e antes da floração, fugindo ao frio forte que queima os cortes. A forma clássica é o vaso, aberto ao centro para entrar luz e ar. Em muitos olivais tradicionais poda-se só de 2 em 2 ou de 3 em 3 anos.",
+    "depende": "Depende da região: em zonas sem geadas pode começar-se mais cedo.",
+    "cena": "podaOlival"
+  },
+  {
+    "id": "olival-18",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "Vários dias de verão acima dos 35 °C ajudam a travar a mosca-da-azeitona.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "Com esse calor morrem muitos ovos e larvas e a mosca quase deixa de pôr. O perigo volta com o fim do verão ameno e húmido. Cada fêmea pode pôr centenas de ovos, normalmente um por azeitona.",
+    "cena": "lupaOlival"
+  },
+  {
+    "id": "olival-19",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "A Oliveira do Mouchão, em Abrantes, é tida como a mais antiga de Portugal. Que idade lhe foi estimada?",
+    "opcoes": [
+      "Cerca de 650 anos",
+      "Cerca de 1300 anos",
+      "Cerca de 3350 anos",
+      "Cerca de 7800 anos"
+    ],
+    "certa": 2,
+    "explicacao": "Investigadores da UTAD fizeram a estimativa em 2016, a partir das medidas do tronco. Fica em Mouriscas e ainda está viva. Uma parte dá azeitona Galega e outra mantém a origem brava, sinal de enxertia.",
+    "cena": "milenar"
+  },
+  {
+    "id": "olival-20",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Para um bom azeite, quanto tempo deve passar, no máximo, entre a apanha e a moenda?",
+    "opcoes": [
+      "Cerca de 24 horas",
+      "Cerca de 5 dias",
+      "Cerca de 2 semanas",
+      "Cerca de 1 mês"
+    ],
+    "certa": 0,
+    "explicacao": "Amontoada, a azeitona aquece, fermenta e ganha o defeito chamado tulha. O melhor é transportá-la em caixas arejadas, não em sacos de plástico. Os antigos guardavam-na dias em sal ou água, e o azeite ressentia-se.",
+    "depende": "Depende da temperatura e do estado da azeitona: com calor ou fruto pisado, convém moer em poucas horas.",
+    "cena": "lagar"
+  },
+  {
+    "id": "olival-21",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual destas variedades é a mais associada aos olivais em sebe?",
+    "opcoes": [
+      "Galega",
+      "Arbequina",
+      "Cordovil de Serpa",
+      "Verdeal Transmontana"
+    ],
+    "certa": 1,
+    "explicacao": "A Arbequina, de origem catalã, tem pouco vigor, produz cedo e adapta-se à máquina. A Galega é a grande variedade do olival tradicional português, mas rende menos azeite e é sensível à gafa.",
+    "cena": "sebe"
+  },
+  {
+    "id": "olival-22",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Porque é que os provadores profissionais usam um copo azul ou escuro para provar azeite?",
+    "opcoes": [
+      "Para proteger o azeite da luz da sala",
+      "Para a cor do azeite não os influenciar",
+      "Para verem melhor as impurezas no fundo",
+      "Para manter o azeite à temperatura certa"
+    ],
+    "certa": 1,
+    "explicacao": "A cor não diz se o azeite é bom. O verde vem da clorofila da azeitona colhida cedo e o dourado de fruto mais maduro. Há azeites excelentes das duas cores.",
+    "cena": "provaAzeite"
+  },
+  {
+    "id": "olival-23",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Que azeite DOP tem como base as variedades Cordovil de Serpa, Verdeal Alentejana e Galega?",
+    "opcoes": [
+      "Azeite de Moura",
+      "Azeite de Trás-os-Montes",
+      "Azeite da Beira Interior",
+      "Azeite do Ribatejo"
+    ],
+    "certa": 0,
+    "explicacao": "O Azeite de Moura vem da margem esquerda do Guadiana, incluindo Serpa e Moura. Em Trás-os-Montes mandam a Cobrançosa, a Madural e a Verdeal Transmontana. A Galega domina na Beira Interior e no Ribatejo.",
+    "cena": "provaAzeite"
+  },
+  {
+    "id": "olival-24",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Num ano bom, que percentagem das flores da oliveira chega normalmente a dar azeitona?",
+    "opcoes": [
+      "Cerca de 1 a 3%",
+      "Cerca de 15 a 20%",
+      "Cerca de 40 a 50%",
+      "Cerca de 70 a 80%"
+    ],
+    "certa": 0,
+    "explicacao": "Uma oliveira adulta pode ter centenas de milhares de flores, por isso bastam 1 a 3% para uma boa colheita. Muitas flores nem sequer têm a parte feminina desenvolvida. O chão branco em junho é normal.",
+    "cena": "lupaOlival"
+  },
+  {
+    "id": "olival-25",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Qual destas doenças da oliveira é causada por uma bactéria?",
+    "opcoes": [
+      "Gafa",
+      "Olho-de-pavão",
+      "Tuberculose",
+      "Verticilose"
+    ],
+    "certa": 2,
+    "explicacao": "A tuberculose forma nódulos nos ramos e entra pelas feridas da poda, do varejo ou do granizo. Convém desinfetar as ferramentas e não podar com chuva. As outras três são causadas por fungos.",
+    "cena": "podaOlival"
+  },
+  {
+    "id": "olival-26",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "A traça-da-oliveira tem três gerações por ano. O que ataca cada uma delas?",
+    "opcoes": [
+      "Raízes, tronco e ramos",
+      "Folhas, flores e frutos",
+      "Casca, madeira e gomos",
+      "Tronco, folhas e raízes"
+    ],
+    "certa": 1,
+    "explicacao": "A geração das folhas passa o inverno em galerias, a da primavera come os botões florais e a do verão entra no caroço. A última costuma dar mais prejuízo, porque faz cair azeitona em setembro.",
+    "cena": "lupaOlival"
+  },
+  {
+    "id": "olival-27",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Num lagar de duas fases, quanto bagaço húmido sobra de 100 quilos de azeitona?",
+    "opcoes": [
+      "Cerca de 10 quilos",
+      "Cerca de 30 quilos",
+      "Cerca de 50 quilos",
+      "Cerca de 80 quilos"
+    ],
+    "certa": 3,
+    "explicacao": "Neste sistema quase toda a água da azeitona fica no bagaço, que sai como uma pasta mole. Dele ainda se extrai óleo de bagaço, e o resto serve para combustível ou composto. No sistema de três fases sai menos bagaço, mas há muita água-ruça.",
+    "cena": "lagar"
+  },
+  {
+    "id": "olival-28",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Porque foi contestada e travada a colheita noturna com máquinas nos olivais em sebe em Portugal?",
+    "opcoes": [
+      "Porque matava aves que dormiam nas árvores",
+      "Porque a azeitona fria estragava as máquinas",
+      "Porque o orvalho da noite aguava o azeite",
+      "Porque os faróis afetavam a floração seguinte"
+    ],
+    "certa": 0,
+    "explicacao": "Tordos e outras aves abrigam-se nas sebes durante a noite e ficam encandeados pelas luzes. Um estudo do INIAV confirmou a mortalidade. O setor suspendeu a prática em 2020.",
+    "cena": "sebe"
+  },
+  {
+    "id": "olival-29",
+    "tipo": "vf",
+    "nivel": "mestre",
+    "pergunta": "A oliveira dá azeitona sobretudo nos raminhos que cresceram no ano anterior.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "As flores nascem nas axilas das folhas da madeira do ano anterior. Por isso uma poda demasiado forte tira azeitona no ano seguinte, e um ano com pouco crescimento também se paga depois.",
+    "cena": "podaOlival"
+  },
+  {
+    "id": "olival-30",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Quanta água de rega gasta normalmente, por ano, um hectare de olival em sebe adulto no Alentejo?",
+    "opcoes": [
+      "300 a 600 metros cúbicos",
+      "2500 a 4000 metros cúbicos",
+      "8000 a 10 000 metros cúbicos",
+      "15 000 a 20 000 metros cúbicos"
+    ],
+    "certa": 1,
+    "explicacao": "São cerca de 250 a 400 litros por metro quadrado, quase sempre gota a gota. A oliveira aguenta bem a seca, mas não o solo encharcado: as raízes asfixiam e apodrecem.",
+    "depende": "Depende do solo, da chuva do ano e da estratégia de rega.",
+    "cena": "regaOlival"
+  }
+]

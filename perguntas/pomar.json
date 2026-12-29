@@ -1,0 +1,451 @@
+[
+  {
+    "id": "pomar-01",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Além do granizo, contra que outro problema do verão ajuda a rede antigranizo num pomar de macieiras?",
+    "opcoes": [
+      "O escaldão da fruta pelo sol",
+      "O bichado que fura as maçãs",
+      "A falta de azoto no solo",
+      "O apodrecimento das raízes"
+    ],
+    "certa": 0,
+    "explicacao": "A rede faz alguma sombra e baixa a temperatura à superfície da fruta. Em ensaios com macieiras, as maçãs queimadas pelo sol caíram para cerca de metade ou menos. Também abranda o vento dentro do pomar.",
+    "cena": "pomar"
+  },
+  {
+    "id": "pomar-02",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "A pera Rocha fica melhor quando amadurece na árvore até estar mole.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "A pera colhe-se ainda firme e acaba de amadurecer depois, em casa ou após a passagem pelo frio. Se ficar na árvore até amolecer, tende a ficar farinhenta e a escurecer por dentro, junto ao coração.",
+    "cena": "pera"
+  },
+  {
+    "id": "pomar-03",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Se semear uma pevide de maçã Gala, a árvore que nasce vai dar maçãs Gala.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "Cada pevide resulta de um cruzamento, por isso a árvore nova é sempre diferente da mãe. Para repetir a variedade é preciso enxertar. Todas as macieiras Gala descendem, por enxertia, de uma única árvore da Nova Zelândia e das suas mutações.",
+    "cena": "mercado"
+  },
+  {
+    "id": "pomar-04",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Uma laranja pode estar madura e doce por dentro com a casca ainda verde.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "A casca só ganha a cor laranja quando as noites arrefecem. Em climas tropicais há laranjas maduras que ficam verdes. No Algarve, que produz a grande maioria dos citrinos portugueses, a cor chega com o frio do outono.",
+    "cena": "laranja"
+  },
+  {
+    "id": "pomar-05",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Que país produz, sozinho, cerca de metade das maçãs do mundo?",
+    "opcoes": [
+      "Estados Unidos",
+      "Polónia",
+      "China",
+      "Turquia"
+    ],
+    "certa": 2,
+    "explicacao": "Segundo a FAO, a China colhe cerca de metade das maçãs do mundo. A maior parte é consumida no próprio país, muita dela da variedade Fuji. A Polónia destaca-se como um dos maiores produtores da Europa.",
+    "cena": "mercado"
+  },
+  {
+    "id": "pomar-06",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Na primavera, porque é que o fruticultor tira muitos pêssegos ainda pequenos da árvore?",
+    "opcoes": [
+      "Para os que ficam crescerem mais",
+      "Para a árvore gastar menos água",
+      "Para as abelhas voltarem à árvore",
+      "Para adiar a colheita um mês"
+    ],
+    "certa": 0,
+    "explicacao": "Chama-se monda. Com menos frutos, cada um recebe mais açúcar e cresce mais, e os ramos partem menos. No pessegueiro é comum deixar um fruto a cada 10 a 20 cm de ramo.",
+    "depende": "Depende do vigor do ramo, da variedade e do calibre que o mercado paga.",
+    "cena": "pessego"
+  },
+  {
+    "id": "pomar-07",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "O «bicho» que se encontra dentro das maçãs é, quase sempre, a cria de que animal?",
+    "opcoes": [
+      "De uma mosca",
+      "De uma borboleta noturna",
+      "De um escaravelho",
+      "De uma minhoca"
+    ],
+    "certa": 1,
+    "explicacao": "É a lagarta do bichado, uma pequena borboleta cinzenta que voa ao entardecer. Muitos pomares usam a confusão sexual: difusores enchem o ar com o cheiro da fêmea e o macho não a encontra.",
+    "cena": "lupaPomar"
+  },
+  {
+    "id": "pomar-08",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Em que região se colhe a grande maioria da castanha portuguesa?",
+    "opcoes": [
+      "Alentejo",
+      "Ribatejo",
+      "Trás-os-Montes",
+      "Beira Litoral"
+    ],
+    "certa": 2,
+    "explicacao": "Trás-os-Montes produz mais de 80% da castanha nacional, com destaque para Bragança e Vinhais. O castanheiro gosta de altitude, de solos ácidos e de invernos frios.",
+    "cena": "castanha"
+  },
+  {
+    "id": "pomar-09",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "De onde vem o nome da pera Rocha?",
+    "opcoes": [
+      "Dos terrenos rochosos onde nasceu",
+      "Da dureza da pera quando é colhida",
+      "Do apelido do dono da primeira árvore",
+      "De uma aldeia do Oeste chamada Rocha"
+    ],
+    "certa": 2,
+    "explicacao": "A árvore original apareceu por acaso, no século XIX, na propriedade de Pedro António Rocha, no concelho de Sintra. A pera agradou, foi multiplicada por enxertia e acabou por conquistar o Oeste.",
+    "cena": "pera"
+  },
+  {
+    "id": "pomar-10",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "A cereja do Fundão cresce nas encostas de que serra?",
+    "opcoes": [
+      "Serra da Gardunha",
+      "Serra de Montejunto",
+      "Serra do Caldeirão",
+      "Serra do Marão"
+    ],
+    "certa": 0,
+    "explicacao": "A Gardunha tem invernos frios, de que a cerejeira precisa para florir bem. As diferenças de altitude e de variedade ajudam a prolongar a campanha. O grande medo é a chuva perto da colheita, que racha a cereja.",
+    "cena": "cereja"
+  },
+  {
+    "id": "pomar-11",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "Numa noite de geada, molhar as flores até ficarem cobertas de gelo pode salvá-las.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "Ao congelar, a água liberta calor e mantém a flor perto dos 0 °C. O truque é não parar: a aspersão tem de continuar até o gelo começar a derreter. Se parar cedo, o estrago pode ser maior do que sem rega.",
+    "cena": "flor"
+  },
+  {
+    "id": "pomar-12",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "A Turquia é o maior produtor mundial de cerejas.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "A Turquia colhe cerca de um quinto das cerejas doces do mundo. A cerejeira tem até o nome ligado à região: «cereja» é associada a Cerasus, antiga cidade na costa turca do Mar Negro.",
+    "cena": "cereja"
+  },
+  {
+    "id": "pomar-13",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "Um pomar só com macieiras Gala, sem outra variedade por perto, dá em geral colheitas normais.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "A maioria das macieiras precisa de pólen de outra variedade que floresça na mesma altura. Por isso se plantam polinizadoras, por vezes macieiras de flor. Também se levam colmeias para o pomar durante a floração.",
+    "cena": "flor"
+  },
+  {
+    "id": "pomar-14",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Num pomar de macieiras com rede antigranizo, que comprimento total têm normalmente os postes?",
+    "opcoes": [
+      "2 a 2,5 metros",
+      "3 a 3,5 metros",
+      "4,5 a 5 metros",
+      "7 a 8 metros"
+    ],
+    "certa": 2,
+    "explicacao": "É preciso descontar a parte enterrada e deixar a rede acima da copa, para não roçar na fruta. Um poste de 4,8 m com 1,2 m no chão fica com cerca de 3,6 m de altura útil.",
+    "depende": "Depende da altura das árvores, do tipo de rede e da exposição ao vento.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-15",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Num pomar com rede antigranizo, a que profundidade se enterram normalmente os postes da linha?",
+    "opcoes": [
+      "20 a 30 centímetros",
+      "40 a 60 centímetros",
+      "1 a 1,2 metros",
+      "2 a 2,5 metros"
+    ],
+    "certa": 2,
+    "explicacao": "Fica enterrado cerca de um quarto do poste. Cada palmo a mais conta muito na resistência ao derrube. Um poste cravado à pressão segura melhor do que um metido num buraco aberto e depois tapado.",
+    "depende": "Depende do solo: em terra arenosa ou encharcada convém enterrar mais.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-16",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Num pomar moderno com arames, a que distância ficam normalmente os postes ao longo da linha?",
+    "opcoes": [
+      "2 a 3 metros",
+      "8 a 10 metros",
+      "18 a 20 metros",
+      "30 a 35 metros"
+    ],
+    "certa": 1,
+    "explicacao": "Uma linha carregada de maçãs funciona como uma vela ao vento. Se os postes ficarem demasiado afastados, os arames cedem e a linha pode tombar inteira, muitas vezes perto da colheita.",
+    "depende": "Depende do vento, da carga de fruta e do peso da rede.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-17",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Porque é que as macieiras enxertadas em M9 precisam de postes e arames toda a vida?",
+    "opcoes": [
+      "Têm raízes fracas e quebradiças",
+      "Crescem até aos oito metros",
+      "Têm ramos que não dobram",
+      "Dão fruta só na ponta da copa"
+    ],
+    "certa": 0,
+    "explicacao": "O M9 é um porta-enxerto ananicante: a árvore fica baixa e dá fruta cedo, muitas vezes ao segundo ou terceiro ano. O preço é uma raiz que não segura a árvore carregada. É dos porta-enxertos de macieira mais usados no mundo.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-18",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Num pomar de macieiras, quando se costuma estender a rede antigranizo?",
+    "opcoes": [
+      "No inverno, logo depois da poda",
+      "No início da floração",
+      "Depois da floração",
+      "Uma semana antes da colheita"
+    ],
+    "certa": 2,
+    "explicacao": "Espera-se pelo fim da floração para não estorvar as abelhas. A rede recolhe-se depois da colheita, para durar mais e não ter de aguentar neve ou temporais de inverno.",
+    "depende": "Depende do risco de granizo na zona: há quem a estenda mais cedo.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-19",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "O que é, afinal, a «Maçã de Alcobaça»?",
+    "opcoes": [
+      "Uma variedade única, criada em Alcobaça",
+      "Várias variedades de uma zona protegida",
+      "Uma Golden colhida mais tarde",
+      "Uma marca de uma só quinta do Oeste"
+    ],
+    "certa": 1,
+    "explicacao": "É uma Indicação Geográfica Protegida. Inclui maçãs dos grupos Gala, Fuji, Golden, Reineta, Casa Nova e outros, desde que venham da zona delimitada e cumpram as regras. A zona abrange mais de uma dezena de concelhos.",
+    "cena": "mercado"
+  },
+  {
+    "id": "pomar-20",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Os fruticultores contam as «horas de frio» do inverno. Em geral, contam as horas abaixo de que temperatura?",
+    "opcoes": [
+      "Cerca de -5 °C",
+      "Cerca de 0 °C",
+      "Cerca de 7 °C",
+      "Cerca de 15 °C"
+    ],
+    "certa": 2,
+    "explicacao": "O valor clássico é 7,2 °C. Sem frio suficiente, a árvore rebenta tarde e floresce de forma irregular. A pera Rocha precisa de cerca de 550 horas; muitas macieiras e cerejeiras pedem mais.",
+    "depende": "Depende do modelo de cálculo: alguns dão pesos diferentes a cada temperatura.",
+    "cena": "podaPomar"
+  },
+  {
+    "id": "pomar-21",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual destas árvores NÃO é atacada pelo fogo bacteriano?",
+    "opcoes": [
+      "Pereira",
+      "Marmeleiro",
+      "Macieira",
+      "Laranjeira"
+    ],
+    "certa": 3,
+    "explicacao": "O fogo bacteriano ataca plantas da família das rosáceas, sobretudo pereiras, macieiras e marmeleiros. Os ramos parecem queimados e as folhas secas ficam agarradas. Em Portugal, é obrigatório comunicar as suspeitas à DGAV.",
+    "cena": "lupaPomar"
+  },
+  {
+    "id": "pomar-22",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Uma macieira vigorosa leva uma poda muito forte no inverno. O que costuma fazer na primavera?",
+    "opcoes": [
+      "Lança muitos ramos fortes e verticais",
+      "Fica um ano inteiro sem rebentar",
+      "Floresce o dobro do ano anterior",
+      "Para de crescer e engrossa o tronco"
+    ],
+    "certa": 0,
+    "explicacao": "A raiz continua do mesmo tamanho e alimenta menos gomos, que disparam em ramos ladrões. Resultado: muita madeira e pouca fruta. Para acalmar a árvore, poda-se menos, dobram-se ramos ou poda-se em verde, no verão.",
+    "depende": "Depende do porta-enxerto, da variedade e da adubação.",
+    "cena": "podaPomar"
+  },
+  {
+    "id": "pomar-23",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "A maçã Bravo de Esmolfe tem o nome de uma aldeia. A que concelho pertence essa aldeia?",
+    "opcoes": [
+      "Moimenta da Beira",
+      "Penalva do Castelo",
+      "Oliveira do Hospital",
+      "Carrazeda de Ansiães"
+    ],
+    "certa": 1,
+    "explicacao": "Esmolfe fica no concelho de Penalva do Castelo, distrito de Viseu. A árvore original terá nascido de semente, há cerca de dois séculos. É uma maçã pequena e muito perfumada, com Denominação de Origem Protegida.",
+    "cena": "mercado"
+  },
+  {
+    "id": "pomar-24",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Num pomar com arames, como se monta o poste da cabeceira para aguentar a tensão?",
+    "opcoes": [
+      "Inclinado para fora e preso a uma âncora",
+      "Inclinado para dentro e sem espia",
+      "Vertical e atado à primeira árvore",
+      "Vertical e menos enterrado que os outros"
+    ],
+    "certa": 0,
+    "explicacao": "Os arames puxam o poste para dentro da linha. A inclinação para fora e a âncora no solo contrariam essa força. Se a cabeceira cede, todos os arames da linha perdem tensão.",
+    "depende": "Depende do sistema: também há cabeceiras verticais com escora ou espia.",
+    "cena": "postes"
+  },
+  {
+    "id": "pomar-25",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Num pomar intensivo de macieiras em M9, quantas árvores se plantam normalmente por hectare?",
+    "opcoes": [
+      "200 a 400",
+      "700 a 1000",
+      "2000 a 4000",
+      "8000 a 10 000"
+    ],
+    "certa": 2,
+    "explicacao": "Um compasso de 4 m entre linhas por 1 m na linha dá 2500 árvores por hectare. Num pomar tradicional, com árvores grandes, cabem poucas centenas. A densidade alta dá produção mais cedo, mas custa muito mais a instalar.",
+    "depende": "Depende da variedade, do solo e da forma de condução.",
+    "cena": "pomar"
+  },
+  {
+    "id": "pomar-26",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "O ar tem 21% de oxigénio. Quanto tem, em geral, uma câmara de atmosfera controlada para maçãs?",
+    "opcoes": [
+      "Cerca de 1 a 3%",
+      "Cerca de 8 a 10%",
+      "Cerca de 14 a 16%",
+      "Cerca de 30 a 35%"
+    ],
+    "certa": 0,
+    "explicacao": "Com pouco oxigénio e temperatura perto dos 0 °C, a maçã quase «adormece» e dura muitos meses. Se o oxigénio descer demasiado, a fruta fermenta. Ninguém pode entrar na câmara sem a arejar: o ar lá dentro mata em minutos.",
+    "depende": "Depende da variedade: cada uma tolera um mínimo diferente de oxigénio.",
+    "cena": "camara"
+  },
+  {
+    "id": "pomar-27",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Uma rega de 5 milímetros num hectare de pomar corresponde a quantos metros cúbicos de água?",
+    "opcoes": [
+      "5 metros cúbicos",
+      "50 metros cúbicos",
+      "500 metros cúbicos",
+      "5000 metros cúbicos"
+    ],
+    "certa": 1,
+    "explicacao": "Um milímetro é um litro por metro quadrado. Num hectare são 10 000 litros, ou 10 metros cúbicos, por cada milímetro. Cinco milímetros dão 50 000 litros, o mesmo que duas cisternas grandes de camião.",
+    "cena": "regaPomar"
+  },
+  {
+    "id": "pomar-28",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Que pH do solo prefere, em geral, o mirtilo?",
+    "opcoes": [
+      "Entre 2,5 e 3,5",
+      "Entre 4,5 e 5,5",
+      "Entre 6,5 e 7,0",
+      "Entre 7,5 e 8,5"
+    ],
+    "certa": 1,
+    "explicacao": "O mirtilo é da família das urzes e gosta de solos ácidos, leves e ricos em matéria orgânica. Num solo calcário não absorve bem o ferro e as folhas amarelecem. Por isso se dá tão bem em Sever do Vouga.",
+    "cena": "mirtilo"
+  },
+  {
+    "id": "pomar-29",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Que parte da luz tira, em geral, uma rede antigranizo preta a um pomar de macieiras?",
+    "opcoes": [
+      "Cerca de 1 a 5%",
+      "Cerca de 15 a 30%",
+      "Cerca de 45 a 55%",
+      "Cerca de 70 a 80%"
+    ],
+    "certa": 1,
+    "explicacao": "As redes brancas ou cristal costumam tirar menos luz do que as pretas. Com mais sombra, maçãs vermelhas como a Gala podem ganhar menos cor. Em troca, a fruta sofre menos com o sol forte.",
+    "depende": "Depende da malha, da cor dos fios e do pó acumulado na rede.",
+    "cena": "pomar"
+  },
+  {
+    "id": "pomar-30",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Depois de sair da fruta, onde é que a larva da mosca-da-fruta se transforma em pupa?",
+    "opcoes": [
+      "Debaixo da casca do tronco",
+      "Enterrada a poucos centímetros no solo",
+      "Enrolada numa folha da copa",
+      "Dentro de um gomo do ano seguinte"
+    ],
+    "certa": 1,
+    "explicacao": "A larva deixa-se cair e enterra-se. Por isso é tão importante apanhar e destruir a fruta caída. Uma só fêmea pode pôr centenas de ovos, e a praga passa dos pêssegos do verão para os citrinos do outono.",
+    "cena": "lupaPomar"
+  }
+]

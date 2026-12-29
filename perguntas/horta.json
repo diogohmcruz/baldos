@@ -1,0 +1,450 @@
+[
+  {
+    "id": "horta-01",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Numa desfolhada tradicional, o que ganhava quem encontrasse o milho-rei, a espiga vermelha?",
+    "opcoes": [
+      "O direito de ir dormir mais cedo",
+      "O direito a dar abraços ou beijos",
+      "Um alqueire de milho da colheita",
+      "A primeira broa da fornada seguinte"
+    ],
+    "certa": 1,
+    "explicacao": "Gritava-se «milho-rei!» e corria-se a roda a distribuir abraços ou beijos. A espiga vermelha era rara no meio das amarelas, por isso a noite animava. Muitos namoros começaram assim.",
+    "depende": "Depende da terra: numas aldeias era um abraço a toda a roda, noutras um beijo a quem se escolhesse.",
+    "cena": "milho"
+  },
+  {
+    "id": "horta-02",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "As galinhas precisam de um galo na capoeira para pôr ovos.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "A galinha põe ovos com ou sem galo. O galo só faz falta para os ovos ficarem fecundados e darem pintos. O que mais pesa na postura é a luz: com os dias curtos do inverno, muitas abrandam ou param.",
+    "cena": "galinhas"
+  },
+  {
+    "id": "horta-03",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Que país produz mais batata no mundo?",
+    "opcoes": [
+      "Alemanha",
+      "Peru",
+      "Estados Unidos",
+      "China"
+    ],
+    "certa": 3,
+    "explicacao": "A China colhe quase um quarto da batata mundial, seguida pela Índia. A batata nasceu nos Andes, na zona do Peru e da Bolívia, mas hoje a Ásia domina. A China é também o maior produtor de tomate.",
+    "cena": "batata"
+  },
+  {
+    "id": "horta-04",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Para que serve sobretudo a amontoa, ou seja, chegar terra ao pé das batateiras?",
+    "opcoes": [
+      "Tapar os tubérculos da luz e dar-lhes espaço",
+      "Travar o crescimento da rama e das folhas",
+      "Atrasar a floração até ao fim do verão",
+      "Afastar os pássaros e os ratos da cultura"
+    ],
+    "certa": 0,
+    "explicacao": "As batatas formam-se acima da batata-mãe e, se apanharem luz, ficam verdes e ganham solanina, que é tóxica. A terra chegada também abafa as ervas. Costuma fazer-se quando a rama tem cerca de um palmo.",
+    "cena": "batata"
+  },
+  {
+    "id": "horta-05",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "O que se tira ao tomateiro quando se faz a desladroa?",
+    "opcoes": [
+      "As primeiras flores de cada cacho",
+      "As raízes que aparecem à superfície",
+      "Os rebentos entre o caule e as folhas",
+      "Os tomates mais pequenos do cacho"
+    ],
+    "certa": 2,
+    "explicacao": "Os «ladrões» nascem na axila das folhas e roubam força à planta. Tirados cedo, à mão, a ferida é pequena. Esta prática combina com tutores e deixa a planta mais arejada.",
+    "depende": "Depende da variedade: nos tomateiros de crescimento determinado, os rasteiros, quase não se desladroa.",
+    "cena": "tomate"
+  },
+  {
+    "id": "horta-06",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Os grelos de nabo que se comem cozidos são que parte da planta?",
+    "opcoes": [
+      "As raízes jovens, antes de engrossarem",
+      "Os rebentos com as flores por abrir",
+      "As primeiras folhas após a germinação",
+      "As vagens verdes, antes de secarem"
+    ],
+    "certa": 1,
+    "explicacao": "O grelo é a haste tenra que o nabo lança quando se prepara para florir. Convém colhê-lo antes de as flores amarelas abrirem, senão fica fibroso. As folhas são as nabiças: a mesma planta dá três petiscos.",
+    "cena": "cozinha"
+  },
+  {
+    "id": "horta-07",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Que couve se vai colhendo folha a folha durante meses e é a clássica do caldo verde?",
+    "opcoes": [
+      "Couve-galega",
+      "Couve-lombarda",
+      "Couve-roxa",
+      "Couve-coração"
+    ],
+    "certa": 0,
+    "explicacao": "A galega não fecha em repolho. Colhem-se as folhas de baixo e o caule continua a subir, por vezes acima da altura de uma pessoa. As outras três formam cabeça e cortam-se de uma vez.",
+    "cena": "cozinha"
+  },
+  {
+    "id": "horta-08",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Qual destas ferramentas é a mais própria para tirar ervas e soltar a terra entre as linhas da horta?",
+    "opcoes": [
+      "A gadanha",
+      "A forquilha",
+      "O machado",
+      "O sacho"
+    ],
+    "certa": 3,
+    "explicacao": "O sacho é uma enxada pequena e leve, boa para trabalhar perto das plantas. Partir a crosta da terra também reduz a água que se perde. Daí o dito de que uma sacha vale por uma rega.",
+    "cena": "ferramentas"
+  },
+  {
+    "id": "horta-09",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Está provado pela ciência que semear no quarto crescente dá colheitas maiores.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "Uma revisão espanhola de 2020 procurou essa prova em artigos e manuais e não encontrou base fiável. A luz da lua cheia é milhares de vezes mais fraca do que a do sol. Ainda assim, o calendário lunar ajudou gerações a organizar o trabalho.",
+    "cena": "regador"
+  },
+  {
+    "id": "horta-10",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Os portugueses são o povo da União Europeia que come mais arroz por pessoa.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "São cerca de 16 a 18 quilos por pessoa e por ano, várias vezes a média europeia. Portugal também produz arroz, sobretudo nos vales do Tejo, do Sado e do Mondego. O carolino é o arroz tradicional destes campos.",
+    "cena": "cozinha"
+  },
+  {
+    "id": "horta-11",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "A que profundidade se planta normalmente a batata de semente?",
+    "opcoes": [
+      "2 a 4 cm",
+      "8 a 15 cm",
+      "22 a 30 cm",
+      "35 a 45 cm"
+    ],
+    "certa": 1,
+    "explicacao": "Muito à superfície, os tubérculos apanham luz e calor. Muito fundo, a planta demora a nascer e pode apodrecer. No Continente, a plantação principal vai de fevereiro a maio, mais cedo no Sul do que no Norte.",
+    "depende": "Depende do solo: em terra leve e seca planta-se mais fundo, em terra pesada e fria mais à superfície.",
+    "cena": "batata"
+  },
+  {
+    "id": "horta-12",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Que tempo põe o agricultor mais em alerta por causa do míldio da batateira?",
+    "opcoes": [
+      "Dias muito quentes, secos e com vento",
+      "Noites de geada forte com céu limpo",
+      "Dias amenos com chuva e muita humidade",
+      "Semanas frias, secas e com muito sol"
+    ],
+    "certa": 2,
+    "explicacao": "O míldio adora folha molhada e temperaturas entre cerca de 10 e 24 graus. Em boas condições, pode arrasar um batatal em pouco mais de uma semana. Foi esta doença que provocou a Grande Fome na Irlanda, no século XIX.",
+    "cena": "pulverizarHorta"
+  },
+  {
+    "id": "horta-13",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Na maior parte do país, qual é a época mais tradicional para semear favas?",
+    "opcoes": [
+      "Outubro e novembro",
+      "Abril e maio",
+      "Junho e julho",
+      "Agosto e início de setembro"
+    ],
+    "certa": 0,
+    "explicacao": "A fava gosta de frio moderado e cresce devagar no inverno, para dar vagens na primavera. Semeada cedo, costuma sofrer menos com o piolho-negro. O calor faz cair as flores.",
+    "depende": "Depende da região: onde as geadas são fortes, como no interior norte, também se semeia em fevereiro ou março.",
+    "cena": "horta"
+  },
+  {
+    "id": "horta-14",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual destas culturas é a melhor para deixar azoto na terra antes de lá pôr couves?",
+    "opcoes": [
+      "Batatas",
+      "Cebolas",
+      "Milho",
+      "Ervilhas"
+    ],
+    "certa": 3,
+    "explicacao": "As raízes das leguminosas têm nódulos com bactérias que captam azoto do ar. Ao colher, corte a rama e deixe a raiz na terra. Outra regra da rotação: não pôr tomate a seguir a batata, porque são da mesma família e partilham doenças.",
+    "cena": "horta"
+  },
+  {
+    "id": "horta-15",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "No consórcio de milho, feijão e abóbora, qual é o principal papel da abóbora?",
+    "opcoes": [
+      "Servir de tutor às outras duas plantas",
+      "Cobrir o chão e guardar a humidade",
+      "Fixar azoto do ar para as outras duas",
+      "Atrair a geada para longe do milho"
+    ],
+    "certa": 1,
+    "explicacao": "As folhas largas da abóbora fazem sombra, seguram a água e abafam as ervas. O milho serve de estaca ao feijão e o feijão fixa azoto. Os povos da América chamavam-lhes «as três irmãs».",
+    "cena": "milho"
+  },
+  {
+    "id": "horta-16",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Qual destas culturas é a menos indicada para receber muita cinza da lareira?",
+    "opcoes": [
+      "Batata",
+      "Couve",
+      "Alho",
+      "Fava"
+    ],
+    "certa": 0,
+    "explicacao": "A cinza de lenha limpa dá potássio e cálcio, mas sobe o pH da terra. A batata prefere solos um pouco ácidos, e com pH alto aparece mais sarna na pele. Já as couves agradecem uma terra menos ácida.",
+    "depende": "Depende do pH do solo: em terra muito ácida, uma dose pequena de cinza não costuma fazer mal.",
+    "cena": "composto"
+  },
+  {
+    "id": "horta-17",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Quanto tempo dura, em geral, a gestação de uma coelha?",
+    "opcoes": [
+      "12 a 15 dias",
+      "20 a 23 dias",
+      "30 a 32 dias",
+      "58 a 63 dias"
+    ],
+    "certa": 2,
+    "explicacao": "É cerca de um mês. Uns dias antes do parto, a coelha arranca pelo da barriga para forrar o ninho. Para comparar: o ovo de galinha choca em 21 dias e a porca anda prenhe cerca de 114.",
+    "cena": "coelhos"
+  },
+  {
+    "id": "horta-18",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Numa rega gota a gota bem feita, de cada 100 litros, quantos são aproveitados pelas plantas?",
+    "opcoes": [
+      "Cerca de 30",
+      "Cerca de 45",
+      "Cerca de 60",
+      "Cerca de 90"
+    ],
+    "certa": 3,
+    "explicacao": "A FAO aponta cerca de 90% para o gota a gota, 75% para a aspersão e 60% para a rega por sulcos. A água cai junto à raiz e a folha fica seca, o que também ajuda contra as doenças.",
+    "depende": "Depende da manutenção: com gotejadores entupidos ou fugas, o aproveitamento baixa muito.",
+    "cena": "regaHorta"
+  },
+  {
+    "id": "horta-19",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "As cenouras saíram bifurcadas e tortas. Qual é a causa mais provável?",
+    "opcoes": [
+      "Falta de sol nas horas de mais calor",
+      "Terra com pedras ou muito compacta",
+      "Sementeira feita na lua errada",
+      "Rega feita sempre ao fim da tarde"
+    ],
+    "certa": 1,
+    "explicacao": "Quando a ponta da raiz encontra um obstáculo, divide-se ou desvia-se. O remédio é terra solta e funda, sem pedras. A cenoura também não gosta de ser transplantada: semeia-se no sítio e desbasta-se.",
+    "cena": "horta"
+  },
+  {
+    "id": "horta-20",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "A couve-penca deve colher-se antes das geadas, porque o frio lhe estraga o sabor.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "É ao contrário: com o frio, a couve acumula açúcares, que a protegem do gelo, e fica mais doce e tenra. Por isso a penca é rainha na Consoada. Para a ter pronta no Natal, transplanta-se em geral no fim do verão.",
+    "cena": "regador"
+  },
+  {
+    "id": "horta-21",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "É proibido alimentar porcos com restos de cozinha, mesmo num quintal com um só animal.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "As lavaduras eram o costume em muitas casas, mas hoje a lei não as permite. O motivo é a peste suína africana: o vírus resiste em carne e enchidos e passa nos restos. Não afeta as pessoas, mas mata porcos e javalis.",
+    "cena": "porco"
+  },
+  {
+    "id": "horta-22",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "O centro de uma pilha de compostagem bem feita pode passar dos 55 graus.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "O calor vem dos micróbios a trabalhar e ajuda a matar sementes de ervas e germes. Para isso, a pilha precisa de volume, ar, humidade e mistura de verdes com secos. Se cheira mal, em geral falta ar ou sobra água.",
+    "cena": "composto"
+  },
+  {
+    "id": "horta-23",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Quantos ovos pode pôr, em geral, uma fêmea do escaravelho da batateira durante a vida?",
+    "opcoes": [
+      "10 a 20",
+      "50 a 100",
+      "300 a 800",
+      "5000 a 10 000"
+    ],
+    "certa": 2,
+    "explicacao": "São postos em grupos, amarelo-alaranjados, na página de baixo das folhas. Por isso, esmagar as primeiras posturas à mão poupa muito trabalho depois. O escaravelho foi detetado em Portugal em 1943.",
+    "depende": "Depende da temperatura e do alimento: com calor e muita rama, a fêmea põe mais.",
+    "cena": "pulverizarHorta"
+  },
+  {
+    "id": "horta-24",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "O que dá à cebola o principal sinal para começar a engrossar o bolbo?",
+    "opcoes": [
+      "A primeira geada do outono",
+      "A duração do dia",
+      "A mudança da lua",
+      "A abertura das flores"
+    ],
+    "certa": 1,
+    "explicacao": "Há cebolas de dias curtos, que engrossam com cerca de 10 a 12 horas de luz, e de dias longos, que pedem 14 ou mais. Com a variedade errada para a época, só se colhe rama. O calor acelera o processo.",
+    "cena": "regaHorta"
+  },
+  {
+    "id": "horta-25",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Em pleno agosto, a alface semeada quase não nasce. Qual é a explicação mais provável?",
+    "opcoes": [
+      "A semente adormece com calor a mais",
+      "A semente precisa de dias mais curtos",
+      "A semente só nasce em terra já estrumada",
+      "A semente precisa de apanhar geada"
+    ],
+    "certa": 0,
+    "explicacao": "Com o solo acima de uns 25 a 30 graus, muita semente de alface entra em dormência. O truque é semear ao fim do dia, à sombra e em terra fresca. Também convém enterrá-la pouco, porque a luz ajuda a germinar.",
+    "depende": "Depende da variedade: há alfaces de verão que germinam melhor com calor.",
+    "cena": "regador"
+  },
+  {
+    "id": "horta-26",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Porque não se deve misturar cal com estrume fresco na mesma altura?",
+    "opcoes": [
+      "O estrume endurece e deixa de se desfazer",
+      "A terra fica ácida demais para as plantas",
+      "A cal perde todo o cálcio para o ar",
+      "O azoto do estrume perde-se como amoníaco"
+    ],
+    "certa": 3,
+    "explicacao": "A cal sobe o pH e o azoto foge para o ar: é aquele cheiro que pica no nariz. O melhor é separar as duas operações por algumas semanas. A calagem corrige solos ácidos, comuns no Norte granítico, e a dose certa sai de uma análise.",
+    "cena": "composto"
+  },
+  {
+    "id": "horta-27",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Em que mês têm os apicultores de fazer a declaração anual das colmeias em Portugal?",
+    "opcoes": [
+      "Janeiro",
+      "Abril",
+      "Setembro",
+      "Dezembro"
+    ],
+    "certa": 2,
+    "explicacao": "A declaração de existências faz-se de 1 a 30 de setembro e indica onde está cada apiário. O número de registo do apicultor tem de estar visível no local. Os dados ajudam a controlar doenças e a orientar apoios.",
+    "cena": "colmeias"
+  },
+  {
+    "id": "horta-28",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Quanto levava, em geral, um alqueire de cereal em Portugal?",
+    "opcoes": [
+      "1 a 3 litros",
+      "13 a 20 litros",
+      "40 a 60 litros",
+      "100 a 120 litros"
+    ],
+    "certa": 1,
+    "explicacao": "Rondava os 13 a 14 litros em Lisboa e passava dos 17 em terras do Entre Douro e Minho. Em muitos sítios chamavam-lhe rasa, por se passar um pau a rasar o cereal. O almude era outra medida, usada para líquidos.",
+    "depende": "Depende da terra: antes do sistema métrico, cada região tinha o seu padrão.",
+    "cena": "milho"
+  },
+  {
+    "id": "horta-29",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "De cada 10 quilos de tomate colhidos em Portugal, quantos vão, em geral, para a indústria?",
+    "opcoes": [
+      "Cerca de 9",
+      "Cerca de 6",
+      "Cerca de 4",
+      "Cerca de 2"
+    ],
+    "certa": 0,
+    "explicacao": "O tomate de indústria passa dos 90% da produção e concentra-se no Ribatejo. Vira sobretudo concentrado, e a maior parte é exportada. Num bom ano, um hectare dá perto de 100 toneladas.",
+    "cena": "tomate"
+  },
+  {
+    "id": "horta-30",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "O alho saiu redondo e inteiro, sem dentes. Qual é a causa mais provável?",
+    "opcoes": [
+      "Terra com demasiado potássio",
+      "Dentes plantados com a ponta para cima",
+      "Falta de frio depois da plantação",
+      "Colheita feita tarde demais"
+    ],
+    "certa": 2,
+    "explicacao": "O alho precisa de semanas de frio para dividir o bolbo em dentes. Por isso planta-se no outono, em geral de outubro a dezembro, e não na primavera. O alho redondo come-se na mesma e pode voltar à terra no outono seguinte.",
+    "depende": "Depende da variedade: umas precisam de mais frio do que outras.",
+    "cena": "cozinha"
+  }
+]

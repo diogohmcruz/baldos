@@ -1,0 +1,447 @@
+[
+  {
+    "id": "vinha-01",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "No século XIX, a filoxera arrasou as vinhas da Europa. O que as salvou?",
+    "opcoes": [
+      "Regar as vinhas com vinagre",
+      "Enxertar em videiras americanas",
+      "Pulverizar com calda bordalesa",
+      "Plantar as vinhas mais fundo"
+    ],
+    "certa": 1,
+    "explicacao": "A filoxera é um inseto minúsculo que veio da América e ataca as raízes da videira europeia. As raízes americanas resistem-lhe. Por isso, quase todas as vinhas de hoje têm raiz americana e copa europeia.",
+    "cena": "podaVinha"
+  },
+  {
+    "id": "vinha-02",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "Portugal produz cerca de metade da cortiça de todo o mundo.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "É o maior produtor mundial, com uma quota próxima dos 50%. O sobreiro só pode ser descortiçado de nove em nove anos, no mínimo. As rolhas naturais fazem-se, em regra, só a partir da terceira tiragem.",
+    "cena": "sobreiro"
+  },
+  {
+    "id": "vinha-03",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "De onde vem quase toda a cor do vinho tinto?",
+    "opcoes": [
+      "Da polpa das uvas",
+      "Das grainhas esmagadas",
+      "Da película das uvas",
+      "Da madeira das pipas"
+    ],
+    "certa": 2,
+    "explicacao": "Na maioria das castas tintas, a polpa é clara. A cor sai das películas durante a pisa e a fermentação. Por isso, com uvas tintas prensadas logo e sem as películas também se faz vinho branco.",
+    "cena": "pisa"
+  },
+  {
+    "id": "vinha-04",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "De que é feita a calda bordalesa, tão usada na vinha?",
+    "opcoes": [
+      "Enxofre e cinza",
+      "Sulfato de cobre e cal",
+      "Sabão e vinagre",
+      "Sal e sulfato de ferro"
+    ],
+    "certa": 1,
+    "explicacao": "O cobre combate o míldio e a cal corrige a acidez, para a calda não queimar as folhas. O nome vem de Bordéus, em França. Conta-se que lá se sujavam assim as videiras à beira da estrada para afastar quem roubava uvas.",
+    "cena": "pulverizarVinha"
+  },
+  {
+    "id": "vinha-05",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Que casta branca deu fama a Monção e Melgaço?",
+    "opcoes": [
+      "Alvarinho",
+      "Encruzado",
+      "Fernão Pires",
+      "Antão Vaz"
+    ],
+    "certa": 0,
+    "explicacao": "O Alvarinho dá vinhos aromáticos e com boa acidez. Do outro lado do rio Minho, na Galiza, a mesma casta chama-se Albariño. É a estrela das Rías Baixas.",
+    "cena": "prova"
+  },
+  {
+    "id": "vinha-06",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "O vinho verde chama-se assim porque é feito com uvas colhidas ainda verdes.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "As uvas são vindimadas maduras. Vinho Verde é o nome de uma região demarcada, no noroeste do país. Costuma associar-se à paisagem muito verde e à frescura dos vinhos, que podem ser brancos, tintos ou rosados.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-07",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "No Alentejo, em que dia manda a tradição abrir as talhas e provar o vinho novo?",
+    "opcoes": [
+      "No dia de Todos os Santos",
+      "No dia de São Martinho",
+      "No dia da Imaculada Conceição",
+      "No dia de Reis"
+    ],
+    "certa": 1,
+    "explicacao": "É a 11 de novembro. No vinho de talha certificado, a data também conta: o vinho tem de ficar na talha pelo menos até esse dia. Fermenta em grandes potes de barro e tira-se por baixo, já filtrado pelas massas.",
+    "cena": "talha"
+  },
+  {
+    "id": "vinha-08",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Na adega, o que é fazer a trasfega?",
+    "opcoes": [
+      "Pisar as uvas no lagar",
+      "Provar o vinho novo da pipa",
+      "Lavar as pipas com água quente",
+      "Mudar o vinho para outra vasilha"
+    ],
+    "certa": 3,
+    "explicacao": "Passa-se o vinho limpo para outra vasilha e deixam-se as borras no fundo. As borras velhas podem dar cheiro a ovos podres. A tradição manda escolher um dia frio e seco, de preferência com pressão alta.",
+    "depende": "Depende do vinho: o número de trasfegas varia, e alguns brancos estagiam de propósito sobre as borras finas.",
+    "cena": "adega"
+  },
+  {
+    "id": "vinha-09",
+    "tipo": "multipla",
+    "nivel": "facil",
+    "pergunta": "Em geral, quando se faz a poda principal da videira?",
+    "opcoes": [
+      "Na primavera, em plena floração",
+      "No verão, com os bagos a pintar",
+      "No inverno, com a videira sem folhas",
+      "No fim do verão, antes da vindima"
+    ],
+    "certa": 2,
+    "explicacao": "A videira está em repouso e tem as reservas guardadas na madeira e nas raízes. Quando se poda tarde, os cortes pingam: diz-se que a videira chora. Podar tarde também atrasa um pouco a rebentação.",
+    "depende": "Depende da zona: onde há geadas de primavera, muitos podam mais tarde para atrasar a rebentação.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-10",
+    "tipo": "vf",
+    "nivel": "facil",
+    "pergunta": "A Espanha tem mais área de vinha do que a Itália, mas costuma produzir menos vinho.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "A Espanha tem a maior área de vinha do mundo, com mais de 900 mil hectares. Muita dessa vinha é de sequeiro, com poucas plantas por hectare. Na produção de vinho, o primeiro lugar costuma ser da Itália ou da França.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-11",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Um poste intermédio de vinha tem cerca de 2,5 m. Quanto fica normalmente enterrado?",
+    "opcoes": [
+      "Entre 15 e 25 cm",
+      "Entre 50 e 70 cm",
+      "Entre 100 e 120 cm",
+      "Entre 140 e 160 cm"
+    ],
+    "certa": 1,
+    "explicacao": "Assim ficam quase 2 m fora da terra para os arames e a vegetação. Os postes de cabeceira são mais fortes e levam espia ou escora, porque aguentam a força dos arames. Entre postes, é comum deixar 5 a 6 m.",
+    "depende": "Depende do solo e do vento: em terra solta ou muito exposta, enterra-se mais.",
+    "cena": "postesVinha"
+  },
+  {
+    "id": "vinha-12",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Numa vinha em bardo trabalhada com trator, qual é a distância normal entre linhas?",
+    "opcoes": [
+      "Entre 0,8 e 1,2 m",
+      "Entre 2 e 3 m",
+      "Entre 4,5 e 5,5 m",
+      "Entre 6 e 7 m"
+    ],
+    "certa": 1,
+    "explicacao": "A largura do trator e das alfaias manda no compasso. Na linha, as videiras ficam muitas vezes a cerca de 1 m umas das outras. Com 2,5 m por 1 m, cabem 4000 videiras num hectare.",
+    "depende": "Depende do declive, do vigor da casta e do trator: no Douro há linhas mais apertadas.",
+    "cena": "tratorVinha"
+  },
+  {
+    "id": "vinha-13",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "O que se faz à videira na empa?",
+    "opcoes": [
+      "Cortam-se as pontas dos pâmpanos",
+      "Tiram-se os ladrões do tronco",
+      "Dobra-se e ata-se a vara ao arame",
+      "Tiram-se folhas junto aos cachos"
+    ],
+    "certa": 2,
+    "explicacao": "A empa faz-se depois da poda. Curvar a vara ajuda os olhos a rebentar de forma mais igual, e antigamente atava-se com vime. As outras opções também são trabalhos reais: desponta, desladroamento e desfolha.",
+    "cena": "podaVinha"
+  },
+  {
+    "id": "vinha-14",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "A «regra dos três dez» (10 °C, 10 mm de chuva, pâmpanos de 10 cm) avisa para que doença?",
+    "opcoes": [
+      "Oídio",
+      "Míldio",
+      "Esca",
+      "Podridão cinzenta"
+    ],
+    "certa": 1,
+    "explicacao": "Quando as três condições se juntam, pode haver a primeira infeção de míldio do ano. O oídio é diferente: não precisa de chuva e combate-se tradicionalmente com enxofre. Os avisos agrícolas dizem quando tratar em cada região.",
+    "cena": "pulverizarVinha"
+  },
+  {
+    "id": "vinha-15",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Numa vinha de zona quente, de que lado da sebe é mais seguro fazer a desfolha?",
+    "opcoes": [
+      "Do lado nascente",
+      "Do lado poente",
+      "Do lado sul",
+      "Dos lados sul e poente"
+    ],
+    "certa": 0,
+    "explicacao": "O sol da manhã é mais brando e seca o orvalho dos cachos. O sol da tarde, do lado poente, pode queimar os bagos: é o escaldão. Cachos arejados têm menos podridão.",
+    "depende": "Depende da orientação das linhas, da casta e do calor do ano; em locais muito quentes quase não se desfolha.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-16",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "A que temperatura fermenta normalmente o mosto de um vinho tinto?",
+    "opcoes": [
+      "Entre 8 e 12 °C",
+      "Entre 15 e 18 °C",
+      "Entre 24 e 29 °C",
+      "Entre 37 e 41 °C"
+    ],
+    "certa": 2,
+    "explicacao": "O calor ajuda a tirar cor e taninos das películas. Perto dos 35 °C, as leveduras sofrem e a fermentação pode parar, com açúcar por gastar. Os brancos fermentam mais frescos, para guardar os aromas.",
+    "depende": "Depende do estilo: um tinto leve e frutado pode fermentar um pouco mais fresco.",
+    "cena": "pisa"
+  },
+  {
+    "id": "vinha-17",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Que bebida se faz juntando aguardente ao mosto, sem o deixar fermentar?",
+    "opcoes": [
+      "Água-pé",
+      "Jeropiga",
+      "Bagaceira",
+      "Vinho de talha"
+    ],
+    "certa": 1,
+    "explicacao": "A aguardente trava as leveduras e o açúcar da uva fica na bebida. A água-pé é quase o contrário: deita-se água sobre o bagaço e sai uma bebida fraca. As duas aparecem nos magustos.",
+    "depende": "Depende da casa: há quem deixe o mosto começar a ferver antes de juntar a aguardente.",
+    "cena": "alambique"
+  },
+  {
+    "id": "vinha-18",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Portugal lidera o consumo de vinho por pessoa. Quantos litros por adulto e por ano?",
+    "opcoes": [
+      "Cerca de 20 litros",
+      "Cerca de 35 litros",
+      "Cerca de 60 litros",
+      "Cerca de 120 litros"
+    ],
+    "certa": 2,
+    "explicacao": "São cerca de 80 garrafas por ano para cada pessoa com 15 ou mais anos. A França e a Itália ficam perto dos 40 litros. Atenção: a conta inclui também o vinho que os turistas bebem cá.",
+    "cena": "prova"
+  },
+  {
+    "id": "vinha-19",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "A Touriga Nacional é a casta com mais área de vinha em Portugal.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "É a mais famosa, mas não a mais plantada. A Tinta Roriz, ou Aragonez, e a Touriga Franca têm ocupado mais área. A Touriga Nacional dá cachos pequenos e, durante muito tempo, foi posta de lado por produzir pouco.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-20",
+    "tipo": "vf",
+    "nivel": "medio",
+    "pergunta": "Se uma vela ficar acesa na adega em fermentação, é seguro entrar.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 1,
+    "explicacao": "A vela pode continuar acesa com dióxido de carbono já em nível perigoso. O gás não tem cheiro, é mais pesado do que o ar e junta-se nas zonas baixas. É preciso arejar bem, usar um detetor e nunca entrar sozinho; se alguém cair, não entre e ligue 112.",
+    "cena": "adega"
+  },
+  {
+    "id": "vinha-21",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Na antiga vinha de enforcado, típica do Minho, onde se apoiavam as videiras?",
+    "opcoes": [
+      "Em árvores vivas",
+      "Em muros de xisto",
+      "Em esteios de granito",
+      "Em estacas de eucalipto"
+    ],
+    "certa": 0,
+    "explicacao": "As videiras subiam por castanheiros, choupos e outras árvores na borda dos campos. O terreno do meio ficava livre para o milho. A vindima fazia-se em escadas muito altas; já na ramada, ou latada, a vinha faz um teto sobre esteios.",
+    "cena": "vinha"
+  },
+  {
+    "id": "vinha-22",
+    "tipo": "multipla",
+    "nivel": "medio",
+    "pergunta": "Ao destilar o bagaço para aguardente, que parte se guarda para beber?",
+    "opcoes": [
+      "A cabeça, que sai primeiro",
+      "O coração, que sai a meio",
+      "A cauda, que sai no fim",
+      "A cabeça e a cauda juntas"
+    ],
+    "certa": 1,
+    "explicacao": "A cabeça cheira a solvente e a cauda traz sabores pesados. O bagaço é o que sobra da prensa: películas, grainhas e, por vezes, engaço, que é o esqueleto do cacho. Uma destilação lenta ajuda a separar bem as partes.",
+    "cena": "alambique"
+  },
+  {
+    "id": "vinha-23",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Um mosto tem 200 g de açúcar por litro. Que grau provável terá o vinho seco?",
+    "opcoes": [
+      "Cerca de 8% vol.",
+      "Cerca de 10% vol.",
+      "Cerca de 12% vol.",
+      "Cerca de 15% vol."
+    ],
+    "certa": 2,
+    "explicacao": "São precisos cerca de 17 g de açúcar por litro para cada grau de álcool. A conta é 200 a dividir por 17, o que dá quase 12. O refratómetro ou o mostímetro permitem fazer esta previsão ainda antes da vindima.",
+    "cena": "pisa"
+  },
+  {
+    "id": "vinha-24",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Num solo com muito calcário ativo, qual destes porta-enxertos aguenta melhor?",
+    "opcoes": [
+      "Riparia Gloire",
+      "101-14 MGt",
+      "3309 Couderc",
+      "41 B"
+    ],
+    "certa": 3,
+    "explicacao": "O 41 B suporta até cerca de 40% de calcário ativo. Os outros três são bem mais sensíveis. Quando o porta-enxerto não aguenta, as folhas ficam amarelas com as nervuras verdes: é a clorose férrica.",
+    "cena": "podaVinha"
+  },
+  {
+    "id": "vinha-25",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Que região foi a primeira do país a ser demarcada para vinho espumante?",
+    "opcoes": [
+      "Bairrada",
+      "Távora-Varosa",
+      "Madeira",
+      "Douro"
+    ],
+    "certa": 1,
+    "explicacao": "Foi em 1989. Fica entre o Douro e o Dão, em terras altas e frescas, e tem herança dos monges de Cister. A Bairrada é a resposta mais tentadora, e a Madeira é famosa por outra razão: vinhos fortificados e envelhecidos com calor.",
+    "cena": "prova"
+  },
+  {
+    "id": "vinha-26",
+    "tipo": "vf",
+    "nivel": "mestre",
+    "pergunta": "Em Colares ainda há videiras plantadas em pé-franco, sem porta-enxerto.",
+    "opcoes": [
+      "Verdadeiro",
+      "Falso"
+    ],
+    "certa": 0,
+    "explicacao": "A filoxera não consegue avançar na areia solta. Por isso, no chão de areia, a casta Ramisco vive sobre as suas próprias raízes. Para plantar, abre-se uma vala na areia até chegar ao barro.",
+    "cena": "postesVinha"
+  },
+  {
+    "id": "vinha-27",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Com a mesma dose de sulfuroso, em que vinho é que ele protege melhor?",
+    "opcoes": [
+      "Num vinho de pH mais baixo",
+      "Num vinho de pH mais alto",
+      "Num vinho com mais açúcar",
+      "Num vinho com mais borras"
+    ],
+    "certa": 0,
+    "explicacao": "Num vinho mais ácido, há mais sulfuroso na forma ativa, que trava micróbios. Com pH alto, a mesma dose protege muito menos. O açúcar e as borras também prendem ou gastam parte do sulfuroso.",
+    "cena": "adega"
+  },
+  {
+    "id": "vinha-28",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "O que distingue a poda Guyot da poda em cordão?",
+    "opcoes": [
+      "Deixa só talões num braço velho",
+      "Deixa uma vara nova todos os anos",
+      "Deixa a videira sem arames",
+      "Deixa a videira dois anos sem corte"
+    ],
+    "certa": 1,
+    "explicacao": "No Guyot, a vara do ano dá os cachos e um talão prepara a vara do ano seguinte. No cordão, há um braço permanente deitado no arame, com talões curtos. O cordão é mais fácil de mecanizar.",
+    "cena": "podaVinha"
+  },
+  {
+    "id": "vinha-29",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Qual destes pares são dois nomes da mesma casta?",
+    "opcoes": [
+      "Fernão Pires e Maria Gomes",
+      "Tinta Roriz e Touriga Nacional",
+      "Arinto e Alvarinho",
+      "Castelão e Baga"
+    ],
+    "certa": 0,
+    "explicacao": "Na Bairrada, a Fernão Pires chama-se Maria Gomes. Há mais casos: a Tinta Roriz do Douro é o Aragonez do Alentejo e o Tempranillo de Espanha. O Arinto chama-se Pedernã na região dos Vinhos Verdes.",
+    "cena": "prova"
+  },
+  {
+    "id": "vinha-30",
+    "tipo": "multipla",
+    "nivel": "mestre",
+    "pergunta": "Qual destes pares de casta e região está errado?",
+    "opcoes": [
+      "Baga e Bairrada",
+      "Encruzado e Dão",
+      "Arinto e Bucelas",
+      "Castelão e Monção"
+    ],
+    "certa": 3,
+    "explicacao": "O Castelão é uma tinta do sul, com fama nas areias de Palmela. Muita gente chama-lhe Periquita. A Baga dá tintos de muita acidez e tanino, bons para guardar e para acompanhar leitão.",
+    "cena": "prova"
+  }
+]
