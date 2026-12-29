@@ -341,7 +341,7 @@ const BONECOS = (() => {
   const cesto = (f) => `${p("M26-92c2-40 46-40 48 0")}${f(38, -98)}${f(60, -98)}${f(49, -102)}
     ${p("M20-94h60l-7 34c-1 4-3 6-7 6H34c-4 0-6-2-7-6z", "#e2bd8f")}${sombra("M20-94h8l6 40c-4 0-6-2-7-6z")}${p("M22-82h56M25-70h51")}${fino("M34-94l3 40M50-94v40M66-94l-3 40")}`;
   const cheia = (x, f) => caixa(x, 62, f(x + 14, 262) + f(x + 36, 260) + f(x + 50, 263) + f(x + 25, 256));
-  const poseCesto = (f) => ({ longe: [[32, -154], [47, -124]], atras: cesto(f), perto: [[32, -171], [60, -204], 30], frente: "" });
+  const poseCesto = (f) => ({ longe: [[32, -154], [47, -124]], atras: cesto(f), perto: [[32, -171], [60, -204], 30] });
   const colher = (quem, f, copa, arv) => `${passaro(140, 34)}${arv || arvore(sitios.map(([x, y]) => f(x, y)).join(""), copa)}${cheia(266, f)}
     ${gente(82, quem, { ...poseCesto(f), sobre: f(68, -221) })}${tufo(24)}${tufo(160)}`;
   const poste = (x, y) => p(`M${x} ${y}h9v${298 - y}h-9z`, "#d9b48c") + sombra(`M${x} ${y}h3v${298 - y}h-3z`) + fino(`M${x + 6} ${y + 20}v18` + (y < 170 ? `M${x + 6} ${y + 90}v20` : ""));
@@ -394,7 +394,7 @@ const BONECOS = (() => {
     ${p("M10-36c-4-14-8-20-4-24 6 0 8 12 9 23zM17-37c0-14 2-22 7-23 3 6-1 16-3 24z", cor)}${p("M6-24c0-10 8-15 16-13 8 1 10 8 9 13-2 6-22 8-25 0z", cor)}${bola(22, -29, 1.7, T, 'stroke="none"')}${fino("M31-25l6-2M31-23l6 1M-6-2q0-10 10-10")}${p("M2 0h16")}</g>`;
   const porco = `${p("M208 276l2 22h14l3-20zM272 276l3 22h14l4-24z", "#e6ab9e")}${p("M304 244c12-2 14-14 6-14s-4 14 8 10")}
     ${p("M198 262c-6-30 20-46 52-46 36 0 58 14 56 40-2 22-18 30-32 30h-56c-12 0-18-10-20-24z", "#f2c3b6")}${sombra("M200 266c30 14 80 14 106-6-4 18-18 26-32 26h-56c-10 0-16-8-18-20z")}
-    ${p("M222 232c-14-10-38-2-42 16l-10 3c-3 6-2 12 1 17l12 1c8 10 28 10 38-2 8-10 9-26 1-35z", "#f2c3b6")}${p("M170 251c5 4 6 12 1 17")}${bola(166.5, 260, 0, T)}${p("M174 257v.1M175 263v.1", "none", 'stroke-width="3"')}
+    ${p("M222 232c-14-10-38-2-42 16l-10 3c-3 6-2 12 1 17l12 1c8 10 28 10 38-2 8-10 9-26 1-35z", "#f2c3b6")}${p("M170 251c5 4 6 12 1 17")}${p("M174 257v.1M175 263v.1", "none", 'stroke-width="3"')}
     ${p("M206 232c-4-10-2-18 4-20 8 4 12 12 12 22z", "#e6ab9e")}${bola(194, 247, 2.1, T, 'stroke="none"')}${p("M186 264q6 5 14 2")}${fino("M262 228q14 0 24 8M236 274q8 3 16 0")}`;
   const espiga = (x, y, a = 0) => `<g transform="translate(${x} ${y}) rotate(${a})">${p("M-6 6c-3-16 0-26 6-28 6 2 9 12 6 28z", "#f0d078")}${fino("M-6-4h12M-7 2h14M-5-11h10M0-22V6M-3.5-16V6M3.5-16V6", .55)}${p("M-7-2c-4 10 0 18 7 20-1-8-3-14-7-20zM7-2c4 10 0 18-7 20 1-8 3-14 7-20z", "#a9c596")}</g>`;
   const milheiro = (x, y) => p(`M${x} 298V${y}`, "none", 'stroke-width="8"') + p(`M${x} 298V${y}`, "none", 'stroke="#a9c596" stroke-width="3.6"') +
@@ -408,7 +408,7 @@ const BONECOS = (() => {
   const talha = (x, e) => mover(x, 298, `${p("M-17-150h34c0 12 6 18 18 32 18 24 16 62-6 100l-7 18h-44l-7-18c-22-38-24-76-6-100 12-14 18-20 18-32z", "#d9a583")}${sombra("M-17-150h10c-2 40-30 60-10 150h-5l-7-18c-22-38-24-76-6-100 12-14 18-20 18-32z")}
     ${p("M-21-156h42v8h-42z", "#d9a583")}${fino("M-36-112q36 10 72 0M-41-94q41 11 82 0M10-60q12 0 18-8")}${bola(0, -22, 4.5, "#8a6552")}`, e);
 
-  const forca = (dir, ponta) => ({ longe: [[38, -154], [57, -168], 90], perto: [[14, -152], [54, -138], 90],
+  const forca = (ponta) => ({ longe: [[38, -154], [57, -168], 90], perto: [[14, -152], [54, -138], 90],
     objeto: `${vara("M62-178V-40", "#d9b48c", 4)}${p("M53-190h18v12H53z", "none", 'stroke-width="4"')}${ponta}` });
   const forquilha = p("M50-42h24M50-42v38M58-42v40M66-42v40M74-42v38", "none", 'stroke-width="5.4"') + p("M50-42h24M50-42v38M58-42v40M66-42v40M74-42v38", "none", 'stroke="#b4c0c4" stroke-width="1.8"');
   const pa = p("M50-44h24v26c0 10-6 16-12 20-6-4-12-10-12-20z", "#b4c0c4") + fino("M62-40v24");
@@ -444,14 +444,14 @@ const BONECOS = (() => {
       ${p("M146 86l12-24h178l12 24z", "#fbf3e4")}${[0, 1, 2, 3, 4, 5, 6].map((i) => p(`M${146 + i * 29} 86h29v22c0 12-29 12-29 0z`, i % 2 ? "#fbf3e4" : "#e39a84")).join("")}
       ${p("M192 182v-20h22v14h-22M276 182v-20h22v14h-22", "#fff")}${fino("M197 168h12M281 168h12")}
       ${gente(82, { ...duarte, avental: "#a9c596", riscas: "#e39a84" }, { longe: [[26, -150], [30, -112]], perto: [[32, -166], [62, -192], 30], sobre: maca(70, -209) })}${tufo(20)}`),
-    camara: cena(parede, `${p("M160 70h182v228H160z", "#cfe0e6")}${mover(0, 0, cheia(172, maca))}${mover(0, -46, cheia(172, (x, y) => maca(x, y, "#c9d79a")))}${mover(0, -92, cheia(172, maca))}
+    camara: cena(parede, `${p("M160 70h182v228H160z", "#cfe0e6")}${cheia(172, maca)}${mover(0, -46, cheia(172, (x, y) => maca(x, y, "#c9d79a")))}${mover(0, -92, cheia(172, maca))}
       ${p("M242 62h104v236H242z", "#f4f7f8")}${sombra("M242 62h8v236h-8z")}${p("M150 56h200v10H150z", "#b4c0c4")}${p("M256 170v40", "none", 'stroke-width="6"')}${p("M298 106v44M279 117l38 22M279 139l38-22M298 114l-6-6M298 114l6-6M298 142l-6 6M298 142l6 6", "none", 'stroke="#8fb0c0" stroke-width="3.6"')}
       ${gente(86, irene, { longe: [[32, -152], [54, -136], 14], atras: prancheta, perto: [[20, -152], [48, -158], 40], sobre: p("M52-160l8-14", "none", 'stroke-width="4"') })}`),
     regaPomar: cena(campoB, regar(carla, muda(196) + muda(246) + muda(296) + gotas)),
 
     // Horta
     batata: cena(campoA, `${passaro(170, 50)}${batateira(214)}${batateira(268)}${batateira(322)}${caixa(4, 54, batata(18, 262) + batata(34, 260) + batata(46, 263) + batata(26, 256))}
-      ${gente(96, joao, forca(1, forquilha))}${p("M138 298c6-8 34-8 42 0z", "#c9a383")}${batata(146, 294)}${batata(176, 292)}`),
+      ${gente(96, joao, forca(forquilha))}${p("M138 298c6-8 34-8 42 0z", "#c9a383")}${batata(146, 294)}${batata(176, 292)}`),
     galinhas: cena(campoB, `${passaro(150, 50)}${p("M26 250v48M104 250v48", "none", 'stroke-width="7"')}${p("M18 178h94v76H18z", "#e2bd8f")}${sombra("M18 178h94v8H18z")}${fino("M18 204h94M18 229h94")}${p("M8 180l57-46 57 46z", "#e39a84")}${fino("M34 170h62M50 156h30")}${p("M50 254v-40c0-14 30-14 30 0v40z", "#6b5444")}
       ${vara("M78 254 128 296", "#d9b48c", 5)}${fino("M92 262l-6 8M104 272l-6 8M116 282l-6 8")}${galinha(44, false)}${galinha(152, false, "#e0a98a")}${galinha(196, true)}
       ${p("M176 270h.1M186 262h.1M170 282h.1M190 280h.1M204 252h.1M180 246h.1M206 284h.1", "none", 'stroke="#e0b95a" stroke-width="4"')}
@@ -521,7 +521,7 @@ const BONECOS = (() => {
     plantar: cena(campoB, `${passaro(200, 50)}${p("M178 298c12-14 74-14 88 0z", "#c9a383")}${vara("M236 290V130", "#d9b48c", 4)}${p("M222 292C224 240 220 200 222 150", "none", 'stroke-width="7"')}${p("M222 292C224 240 220 200 222 150", "none", 'stroke="#b9a283" stroke-width="3"')}
       ${mover(222, 140, ramo(0, 0, -90))}${ramo(204, 172, -150)}${ramo(244, 166, -30)}${ramo(206, 204, -160)}${ramo(242, 200, -24)}${p("M218 220q12-6 22 0")}
       ${p("M286 262h40l-6 36h-28z", "#e0a98a")}${p("M282 254h48v9h-48z", "#e0a98a")}${p("M306 254v-60")}${ramo(306, 200, -90)}${ramo(294, 226, -150)}${ramo(320, 224, -30)}
-      ${gente(82, { ...alice, camisa: "#f3dda0", chapeu: ["bone", "#8fae7c"], cabelo: ["rabo", "#a8705a"] }, forca(1, pa))}${p("M122 298c6-9 34-9 42 0z", "#c9a383")}${tufo(24)}`),
+      ${gente(82, { ...alice, camisa: "#f3dda0", chapeu: ["bone", "#8fae7c"], cabelo: ["rabo", "#a8705a"] }, forca(pa))}${p("M122 298c6-9 34-9 42 0z", "#c9a383")}${tufo(24)}`),
     milenar: cena(campoA, `${p("M168 298c20-14 22-40 14-70-8-28 2-52-14-80l22-10c10 14 16 26 18 40 8-16 10-34 6-58h26c-2 24 2 42 12 58 4-20 14-34 30-46l18 14c-18 20-22 44-18 70 6 34 20 62 46 82z", "#b9a283")}${sombra("M168 298c20-14 22-40 14-70-8-28 2-52-14-80l10-4c18 30 10 54 20 84 8 30 4 54-8 70z")}
       ${fino("M206 292c10-30-4-54 6-88M232 294c-8-30 6-60-2-96M256 292c-10-34 4-54-2-78M278 294c-8-20-14-34-14-56")}${p("M218 262c-4-20 4-36 12-36s12 20 6 40c-4 10-14 8-18-4z", "#8f7a60")}
       ${p("M150 150c-20-4-20-28-4-34-6-22 16-38 34-28 12-26 52-28 64-6 18-14 50-6 50 16 22-4 36 18 24 34 12 14-2 34-20 28-12 14-38 12-46-2-14 14-42 12-52-4-14 14-42 12-50-4z", "#c3cda2")}${p("M170 104q7-7 15-3M250 90q9-4 15 3M214 128q8 5 15-1")}${ramo(196, 118, -12)}${ramo(240, 112, 10)}${ramo(284, 122, -14)}${ramo(170, 134, 8)}${azeitona(220, 104, roxa)}${azeitona(262, 138)}${azeitona(304, 138, roxa)}
